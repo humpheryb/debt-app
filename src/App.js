@@ -1,3 +1,9 @@
+import DebtReductionCalculator from './DebtReductionCalculator';
+function App(){ return <DebtReductionCalculator/> }
+export default App;
+
+
+/*
 import logo from './logo.svg';
 import './App.css';
 
@@ -23,3 +29,4 @@ function App() {
 }
 
 export default App;
+*/
